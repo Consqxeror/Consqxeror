@@ -1,0 +1,1 @@
+{"name":"railsense-ai","private":true,"scripts":{"build":"esbuild main.jsx --bundle --minify --outfile=web/app.js && esbuild worker.mjs --bundle --minify --format=esm --outfile=worker.js","test":"node verify.mjs"},"dependencies":{"esbuild":"0.28.2","react":"19.3.1","react-dom":"19.3.1"}}
