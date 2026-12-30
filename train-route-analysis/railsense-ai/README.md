@@ -5,6 +5,8 @@ Abhishek Pandey | Independent extension of my Sysslan IT Solutions internship st
 
 Search 11,113 train numbers, inspect timetable coverage for 8,147 station codes, find direct services and compare full-route journey estimates. The schematic shows station order and cumulative distance. No GPS or real-time operations feed is used. The Report button exports the current predictor inputs and results as text.
 
+[Portfolio case study](https://abhi-portf.pages.dev/#train-route) · [Original internship notebooks](../)
+
 ## Evaluation
 
 I ordered 186,074 records by station sequence within each train number. Each consecutive leg and intermediate dwell uses the forward clock difference modulo 24 hours. This captures repeated midnight crossings but cannot recover missing whole days between events. The training script filters sequence gaps, decreasing distance, implausible speeds, dwells over three hours and legs over twelve hours. 219 journeys are excluded from fitting. Their records remain searchable. Predictions for extreme or unusual scenarios are extrapolations.
