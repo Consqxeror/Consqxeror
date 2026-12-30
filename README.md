@@ -11,6 +11,7 @@ I work with performance reports across **20+ SmartByte branches**. I use campaig
 
 | Project | Question | What to explore |
 | --- | --- | --- |
+| [Train Route Analysis](./train-route-analysis/) | How well do distance and station count explain journey time? | Sysslan internship · 11,113 train numbers · [Interactive results](https://abhi-portf.pages.dev/#train-route) · 28% lower MAE than a median baseline. |
 | [Architect Analytics](https://architect-analytics-ai.pages.dev/) | Which cities drive revenue, and how much becomes profit? | Filter 960 sample retail records, compare monthly trends and inspect the 16.05% profit margin. |
 | [Asterwell](https://asterwell.pandeyabhi941.workers.dev/?v=2) | When does outpatient demand peak? | Compare hourly appointments, department workload and collections using fictional data. |
 | [SmartByte Attendance](https://smartbyte-snowday.pages.dev/) | Who checked in late or missed a session? | Follow QR check-ins through to batch-level reporting. |
