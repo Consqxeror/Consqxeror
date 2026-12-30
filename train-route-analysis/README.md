@@ -6,6 +6,12 @@
 
 How much can distance and the number of station records tell us about a train’s scheduled journey time?
 
+## RailSense AI · Advanced extension
+
+[Open the app](https://railsense-ai.pages.dev/) · [Source and evaluation](./railsense-ai/) · [Portfolio](https://abhi-portf.pages.dev/#train-route)
+
+I compared five models with grouped route splits and inferred day rollovers. XGBoost achieved 39.59 minutes test MAE across 2,207 train numbers. The original results below use a different duration target and split.
+
 ## Findings
 
 Across 186,074 timetable records, I identified 11,113 train numbers and 8,147 station codes. CSMT had the most distinct train numbers (1,027), followed by KYN (828) and TNA (796). These counts describe timetable coverage, not passenger volume. Distance and the duration proxy had a Pearson correlation of 0.636.
